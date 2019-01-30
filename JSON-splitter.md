@@ -12,4 +12,4 @@ Program will generate a set of files named
 
 # Note
 
-Do not upload original file!
+Do not upload original file! JSON splitter processes JSON files generated with ScanGraph enabled.
