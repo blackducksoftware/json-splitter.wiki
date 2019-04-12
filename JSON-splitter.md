@@ -5,7 +5,7 @@ Uploaded One file at the time greatley reduces chances of failure.
 
 # Usage
 
-python3 split_scan_grap_json.py "<Original JSON File>"
+python3 split_scan_grap_json.py Original_JSON_File
 
 Program will generate a set of files named
 <Original JSON File>-xxxxxxxx.json
