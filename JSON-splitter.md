@@ -1,7 +1,7 @@
 # Rationale
 
-Large scans pose a problem for Blackduck in general, may ail due to insufficient resources and take uncertain amount of time to process. This utility allows to break it into manageable chunks while maintaining project.
-Uploaded One file at the time greatley reduces chances of failure.
+Large scans pose a problem for Blackduck in general. Scans may fail due to insufficient resources and can take uncertain amount of time to process. This utility allows to break it into manageable chunks while maintaining single project.
+Uploading one file at the time greatly reduces chances of failure.
 
 # Usage
 
