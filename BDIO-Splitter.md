@@ -13,35 +13,45 @@ The process is as following:
 uncompress original file into the source directory:
 It should produce a dataset looking like following:
 
-`source-folder`
-`|- bdio-header.jsonld`
-`|- bdio-entry-00.jsonld`
-`. . .`
+```
+source-folder
+|- bdio-header.jsonld
+|- bdio-entry-00.jsonld
+. . .
+```
 
 Set `datadir` variable to the source folder
 Set `outdir` variable to the destination folder
 
 Invoke as following:
 
-`python3 split_scan_graph_bdio.py`
+```
+python3 split_scan_graph_bdio.py
+```
 
 Once completed outdir will contain a set of folders
-`outdir`
-`|- _part00`
-`|- _part01`
-`. . . `
+```
+outdir
+|- _part00
+|- _part01
+. . .
+```
 
-Each containing a set of jsonld files that will make a valid BDIO document
+Each containing a set of **jsonld** files that will make a valid BDIO document
 
 Compress them by executing the following command in the `outdir` folder:
 
-`for i in _* ; do echo $i ; (cd $i ; zip ../${i}.bdio bdio-header.jsonld bdio-entry-* ) ; done`
+```
+for i in _* ; do echo $i ; (cd $i ; zip ../${i}.bdio bdio-header.jsonld bdio-entry-* ) ; done
+```
 
 this will produce a set of files as:
 
-`_part00.bdio`
-`_part01.bdio`
-`. . .`
+```
+_part00.bdio
+_part01.bdio
+. . .
+```
 
 Each of them could be uploaded and processed individually
 
