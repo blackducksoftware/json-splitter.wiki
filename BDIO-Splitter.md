@@ -20,13 +20,10 @@ source-folder
 . . .
 ```
 
-Set `datadir` variable to the source folder
-Set `outdir` variable to the destination folder
-
 Invoke as following:
 
 ```
-python3 split_scan_graph_bdio.py
+python3 split_scan_graph_bdio.py -in source-folder -out outdir
 ```
 
 Once completed outdir will contain a set of folders
@@ -55,8 +52,24 @@ _part01.bdio
 
 Each of them could be uploaded and processed individually
 
+## Command line options:
+```
+options:
+  -h, --help            show this help message and exit
+  -in INPUT_DIR, --input-dir INPUT_DIR
+                        Location for uncompressed source BDIO file
+  -out OUTPUT_DIR, --output-dir OUTPUT_DIR
+                        Lokation for generated BDIO filesets
+  -mn MAX_FILE_ENTRIES, --max-file-entries MAX_FILE_ENTRIES
+                        Maximum scan node entries per generated BDIO file
+  -mcn MAX_CHUNK_NODES, --max-chunk-nodes MAX_CHUNK_NODES
+                        Maximum scan node entries per single bdio-entry file
+  -pn PROJECT_NAME, --project-name PROJECT_NAME
+                        Change project name
+  -pv PROJECT_VERSION, --project-version PROJECT_VERSION
+                        Change project version
+```
+
 # TODO
 
-* Add command line processing
 * Add file size computation for bdio-entry-xx.jsonld files
-* Add Project name and version override options
